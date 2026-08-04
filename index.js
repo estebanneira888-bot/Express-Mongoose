@@ -1,3 +1,5 @@
+// Cambio realizado por Ronaldo para la actividad de Git
+
 import express from 'express';
 import dotenv from 'dotenv';
 import connectDB from './src/config/db.js';
